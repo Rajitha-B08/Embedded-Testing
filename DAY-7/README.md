@@ -17,7 +17,7 @@
 
 **Problem:** Given a circular array, find the next greater element for every element. If no greater element exists, return -1.
 
-File Name: greater_element.py
+File Name: `greater_element.py`
 
 ### Edge Cases
 - Empty array.
@@ -46,7 +46,7 @@ Output: [-1, 5, 5, 5, 5]
 
 **Problem:** Implement a simple text editor that supports typing, undo, and redo operations using stacks.
 
-File Name: textEditor.py
+File Name: `textEditor.py`
 
 ### Edge Cases
 - Undo when there is no previous operation.
@@ -85,7 +85,7 @@ Output: "Hi"
 
 **Problem:** Given an array and a window size k, find the maximum element in every contiguous window of size k using a deque.
 
-File Name: max_element.py
+File Name: `max_element.py`
 
 ### Edge Cases
 - Empty array.
@@ -121,7 +121,7 @@ Output: [4, 4, 4]
 
 **Problem:** Given the burst time of processes and a time quantum, schedule the processes using Round Robin scheduling with a circular queue.
 
-File Name: round_robin.py
+File Name: `round_robin.py`
 
 ### Edge Cases
 - No processes available.
@@ -162,7 +162,7 @@ Completion Times: [4, 6]
 
 **Problem:** Given two sorted linked lists, merge them into one sorted linked list.
 
-File Name: sort_list.py
+File Name: `sort_list.py`
 
 ### Edge Cases
 - Both lists are empty.
@@ -199,7 +199,7 @@ Output:
 
 **Problem:** Given a circular linked list, split it into two circular linked lists. If the number of nodes is odd, the first list should contain one extra node.
 
-File Name: split_list.py
+File Name: `split_list.py`
 
 ### Edge Cases
 - Empty circular linked list.
